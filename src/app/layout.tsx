@@ -25,8 +25,8 @@ const notoSerifKr = Noto_Serif_KR({
 });
 
 export const metadata: Metadata = {
-  title: '타로에게 물어봐',
-  description: '살까 말까, 할까 말까, 만날까 말까 — 카드 세 장이 답한다.',
+  title: '답정타로',
+  description: '살까 말까, 할까 말까, 만날까 말까 — 답은 정해져 있고 카드가 뽑아준다.',
 };
 
 export default function RootLayout({

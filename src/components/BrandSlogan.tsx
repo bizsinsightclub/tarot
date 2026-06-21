@@ -5,15 +5,13 @@ export function BrandSlogan() {
         className="font-serif-kr font-semibold text-4xl md:text-5xl text-pf-fg leading-tight"
         style={{ letterSpacing: '0.04em' }}
       >
-        타로에게
-        <br className="sm:hidden" />
-        <span className="sm:ml-3"> 물어봐</span>
+        답정타로
       </h1>
       <p
         className="mt-6 font-display italic text-base text-pf-accent-soft"
         style={{ letterSpacing: '0.32em' }}
       >
-        ASK THE TAROT
+        THE CARDS ALREADY KNOW
       </p>
     </div>
   );

@@ -11,20 +11,20 @@ export const SITUATIONS: Situation[] = [
   {
     key: 'buy',
     ko: '살까 말까',
-    subtitle: '구매 결정',
-    question: '이 물건을 사야 할까요?',
+    subtitle: '#뽐뿌 #일단지르기',
+    question: '이거 질러도 될까?',
   },
   {
     key: 'act',
     ko: '할까 말까',
-    subtitle: '실행 결정',
-    question: '이 행동을 해야 할까요?',
+    subtitle: '#에라모르겠다 #고고',
+    question: '이거 해도 될까?',
   },
   {
     key: 'relate',
     ko: '만날까 말까',
-    subtitle: '관계 결정',
-    question: '이 관계를 이어가야 할까요?',
+    subtitle: '#썸타나 #손절각',
+    question: '이 사람 계속 만나도 될까?',
   },
 ];
 
